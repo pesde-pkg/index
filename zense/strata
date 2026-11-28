@@ -1,0 +1,11 @@
+["0.1.0 roblox"]
+published_at = "2026-11-28T17:33:41.351414415Z"
+description = "Typed, versioned schemas for Roblox player data: one declaration gives you the Luau type, defaults, DataStore-safe validation and migrations."
+license = "MIT"
+authors = ["Zense"]
+repository = "https://github.com/Layfate/Strata"
+
+["0.1.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
