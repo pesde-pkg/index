@@ -1,0 +1,11 @@
+["0.1.0 roblox"]
+published_at = "2026-11-28T17:33:57.502388165Z"
+description = "Client prediction, server reconciliation, interpolation and lag compensation for Roblox, with safe buffer codecs for UnreliableRemoteEvent."
+license = "MIT"
+authors = ["Zense"]
+repository = "https://github.com/Layfate/Rewind"
+
+["0.1.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
