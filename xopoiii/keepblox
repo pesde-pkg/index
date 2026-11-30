@@ -442,3 +442,15 @@ repository = "https://github.com/XopoIII/KeepBlox"
 environment = "roblox_server"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.10.1 roblox_server"]
+published_at = "2026-11-30T13:29:37.554110586Z"
+description = "Player data for Roblox that loses nothing, fails loudly, and never stutters a frame"
+license = "MIT"
+authors = ["XopoIII"]
+repository = "https://github.com/XopoIII/KeepBlox"
+
+["0.10.1 roblox_server".target]
+environment = "roblox_server"
+lib = "src/init.luau"
+build_files = ["src"]
