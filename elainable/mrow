@@ -8,3 +8,14 @@ repository = "https://github.com/elainable/mrow"
 ["0.1.0 luau".target]
 environment = "luau"
 lib = "src/init.luau"
+
+["0.1.1 luau"]
+published_at = "2026-12-01T22:00:38.953731951Z"
+description = "A parser combinator library for Luau"
+license = "MIT"
+authors = ["yaeju1205"]
+repository = "https://github.com/elainable/mrow"
+
+["0.1.1 luau".target]
+environment = "luau"
+lib = "src/init.luau"
