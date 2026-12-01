@@ -1,0 +1,10 @@
+["0.1.0 luau"]
+published_at = "2026-12-01T21:56:30.973379212Z"
+description = "A parser combinator library for Luau"
+license = "MIT"
+authors = ["yaeju1205"]
+repository = "https://github.com/elainable/mrow"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
