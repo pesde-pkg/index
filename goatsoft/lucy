@@ -1,0 +1,636 @@
+["0.4.0 roblox"]
+published_at = "2026-12-02T05:37:50.206273346Z"
+description = "Lucy: a UI and app framework for Roblox, built on Universal Styling"
+license = "MIT"
+authors = ["GOATsoft <hello@goatsoft.io>"]
+repository = "https://github.com/goatsoft/lucy"
+
+["0.4.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+[["0.4.0 roblox".docs]]
+label = "Benchmarks"
+name = "benchmarks"
+hash = "e8eb4c6ce5b5640f036f18e9146e5e4f7428f79f95c7f2845ccb080c1eb2fc39"
+
+[["0.4.0 roblox".docs]]
+label = "Components"
+
+[["0.4.0 roblox".docs.items]]
+label = "Accordion"
+name = "components/accordion"
+hash = "1e88be52bb6a238a715730a044039215ff1c532361f474ffed41da707796fc95"
+
+[["0.4.0 roblox".docs.items]]
+label = "Alert"
+name = "components/alert"
+hash = "35b7b2f375508365af688ed528168cd740a847e5782dcd43e8d2f303e4efb1eb"
+
+[["0.4.0 roblox".docs.items]]
+label = "Arrow"
+name = "components/arrow"
+hash = "e4c3f163b9b9642651b1fdcab0943ea72d0144fcf74f94aca1ed0330e2d91551"
+
+[["0.4.0 roblox".docs.items]]
+label = "Attribution"
+name = "components/attribution"
+hash = "a08ab60b9f8cde9842309776dd4edce6f20093d7b1cf32c38d483e2a89899d45"
+
+[["0.4.0 roblox".docs.items]]
+label = "Avatar"
+name = "components/avatar"
+hash = "c98b8d3dbe107813b4b41eed9007365691dcf28a517d18bccf0ecf98fa0dceeb"
+
+[["0.4.0 roblox".docs.items]]
+label = "Badge"
+name = "components/badge"
+hash = "c1f227076af5297fb0e1ad4fac6c4b04cd8a7c9de6b5741f6a3148c229dc1d54"
+
+[["0.4.0 roblox".docs.items]]
+label = "Button"
+name = "components/button"
+hash = "6600a746da000aa3f6134b3966b6408cab2b3a05cf5942d8effcdb8369bfe801"
+
+[["0.4.0 roblox".docs.items]]
+label = "Checkbox"
+name = "components/checkbox"
+hash = "4daf7ad797b57fcda56153c6401085f7d1513b2fa97e14297969db8b5e97224f"
+
+[["0.4.0 roblox".docs.items]]
+label = "Collapsible"
+name = "components/collapsible"
+hash = "f4620cbb707e4b412ee22720901784209176cda5c45e0f5cf36845a3c6f23fb8"
+
+[["0.4.0 roblox".docs.items]]
+label = "Components"
+name = "components/index"
+hash = "a633930c57ee519d33a570fe189dc65f27dad96d2b89c0aa45dbf1aa830ed529"
+
+[["0.4.0 roblox".docs.items]]
+label = "DataGrid"
+name = "components/data-grid"
+hash = "10681c057281671ec6cc5de91f1ee65b09a5a45f3bcc698ff8826450b96a4335"
+
+[["0.4.0 roblox".docs.items]]
+label = "Dialog"
+name = "components/dialog"
+hash = "36dc2b28eeab0a7af0c95122edd03e30cead500c8743caebb01d475d1fa13540"
+
+[["0.4.0 roblox".docs.items]]
+label = "Dialogue"
+name = "components/dialogue"
+hash = "92af4095674023dae2b083b4460a3ba3b61b11f9efd7c10c90a0a0192c87676b"
+
+[["0.4.0 roblox".docs.items]]
+label = "Effect"
+name = "components/effect"
+hash = "a1ef4ee1efa71f03c05cac72c62c98b5abaa4c22b84e01c93de581b3ce8a5fb8"
+
+[["0.4.0 roblox".docs.items]]
+label = "Gradient"
+name = "components/gradient"
+hash = "fb1131bee3fd3e5323686b77844cc095550e640bf98457b01ca178417c81ad3d"
+
+[["0.4.0 roblox".docs.items]]
+label = "Grid"
+name = "components/grid"
+hash = "aa60301f90e02f1f0710c241a80c1dd4984e6d53f5ecd7f5d74e5eb104e0d737"
+
+[["0.4.0 roblox".docs.items]]
+label = "Icon"
+name = "components/icon"
+hash = "b45d5bb9bdd16f19a0610bb1733371f8d5a6b077f037498c818d83335ec9244c"
+
+[["0.4.0 roblox".docs.items]]
+label = "IconStack"
+name = "components/icon-stack"
+hash = "442744026944d9a8f7ac83b1c2974e4aa550b47a0229c38553ec804ca743d3e1"
+
+[["0.4.0 roblox".docs.items]]
+label = "Image"
+name = "components/image"
+hash = "4fe76d56b4343fdcc2a65b7132898a2272ba825d1f014acdf6bc13f7e8fcbd97"
+
+[["0.4.0 roblox".docs.items]]
+label = "Inline Confirm"
+name = "components/inline-confirm"
+hash = "8c75238844e538dc2c622a645f4113b4950fdf5d0370de0c6d55cee1485e33fd"
+
+[["0.4.0 roblox".docs.items]]
+label = "Input"
+name = "components/input"
+hash = "273cbd5dc89d3f6b81e61262c70d0c9b94f0f7c95e5dd525ba4a68af3f04dcf8"
+
+[["0.4.0 roblox".docs.items]]
+label = "Item"
+name = "components/item"
+hash = "3b9f48ed3a557994ddf6949414640f11a359567c05add99adbc0173aa8be5bd9"
+
+[["0.4.0 roblox".docs.items]]
+label = "Kbd"
+name = "components/kbd"
+hash = "ac3ba65932b4d0af12b51810ca2df7152ddb6ac8350cd16f995fa7761970093a"
+
+[["0.4.0 roblox".docs.items]]
+label = "Leaderboard"
+name = "components/leaderboard"
+hash = "1ab133149095bce6a78b82a5afefa4e5eeed2ac8fc22b07af9fb6a5d6c2d3e00"
+
+[["0.4.0 roblox".docs.items]]
+label = "List"
+name = "components/list"
+hash = "72145bc27b1d2bf49e9498d4070ea6c30e737cad234849add7ca10e5959a8190"
+
+[["0.4.0 roblox".docs.items]]
+label = "Marquee"
+name = "components/marquee"
+hash = "40dce7688c33d022db799190cd58a2841ef36e1d8f3816c2c8e98619e4cb52b1"
+
+[["0.4.0 roblox".docs.items]]
+label = "Menu"
+name = "components/menu"
+hash = "492f690f12892e96bb0e043884b46ad5949f5a599074d18adbc5fc2790c8d063"
+
+[["0.4.0 roblox".docs.items]]
+label = "Number Field"
+name = "components/number-field"
+hash = "2c4fb034de79d7cd78e011253a610537683cd1da8313967cb740e764139411a1"
+
+[["0.4.0 roblox".docs.items]]
+label = "Panel"
+name = "components/panel"
+hash = "c6508f578026a887934fe2aec54c16c2697099625e8787da7b5095ac7af07d07"
+
+[["0.4.0 roblox".docs.items]]
+label = "Pressable"
+name = "components/pressable"
+hash = "b09b2079f4316d68f5713b2dd4494fc988a9b5cacf22dc8706170343702e6411"
+
+[["0.4.0 roblox".docs.items]]
+label = "Progress"
+name = "components/progress"
+hash = "3d518189f554f66dddbca0e0fd09ca071dd5fa5cf8a98e7bfb9aa627798d4a16"
+
+[["0.4.0 roblox".docs.items]]
+label = "Prompt"
+name = "components/prompt"
+hash = "56509c3e1abab2e694bfa36ed64881849e7b71cd669f370806ebb762c21ae179"
+
+[["0.4.0 roblox".docs.items]]
+label = "Radio Group"
+name = "components/radio-group"
+hash = "c4d7d68c35c713628fc4db404610c599bf8d2f16680a896c2352dbc4c285f5d8"
+
+[["0.4.0 roblox".docs.items]]
+label = "Scroll Area"
+name = "components/scroll-area"
+hash = "1d63db74c674c0564318e8b6b5e86ded163681dd9c7d5aa671adec29aedc00ca"
+
+[["0.4.0 roblox".docs.items]]
+label = "Select"
+name = "components/select"
+hash = "a7fba19df7a931f6498f01e658c75cee7ade6deaba3c303d72c06f6bb8df2fe6"
+
+[["0.4.0 roblox".docs.items]]
+label = "Separator"
+name = "components/separator"
+hash = "ec18b30ac4672b8f3f83a27a891a0d86cd140c51c266caa1b361cc171c6b169f"
+
+[["0.4.0 roblox".docs.items]]
+label = "Sheet"
+name = "components/sheet"
+hash = "59eee44c713e4ae00cdf7f35f34c741051a41aaec4a8b3310f03af15deb1454d"
+
+[["0.4.0 roblox".docs.items]]
+label = "Skeleton"
+name = "components/skeleton"
+hash = "7f23c4decfc4b76b0bdbc6fcbd138809131733c2fc86f71065821e0c2332633a"
+
+[["0.4.0 roblox".docs.items]]
+label = "Slider"
+name = "components/slider"
+hash = "cddbe095b6023fcaeefe7b7e62a986fc903f5b10fb1168f1a08cdd464286a92e"
+
+[["0.4.0 roblox".docs.items]]
+label = "Slot"
+name = "components/slot"
+hash = "b3db1362507a1d95e83b05d71dd7790ecb5661cc9e42d18c7e95c5f7d1aff43a"
+
+[["0.4.0 roblox".docs.items]]
+label = "SortButton"
+name = "components/sort-button"
+hash = "93d1909e8ef1b2b9e538f35f20cc508837045cafd8097b2b61c9d344297d941b"
+
+[["0.4.0 roblox".docs.items]]
+label = "Spinner"
+name = "components/spinner"
+hash = "9ee3ebce98664a3922a47c26e0f2791a89ec5e197babd9a0b3b81d9f9afbd01e"
+
+[["0.4.0 roblox".docs.items]]
+label = "Stack"
+name = "components/stack"
+hash = "929aa05d7a7fa28ae3171f56253ad924e259860f81f72ba119267aa129734f73"
+
+[["0.4.0 roblox".docs.items]]
+label = "Switch"
+name = "components/switch"
+hash = "f04f1659a48d734665f5a1a314968300d4235fe1092ed93ef1107a46826771ec"
+
+[["0.4.0 roblox".docs.items]]
+label = "Table"
+name = "components/table"
+hash = "0628802f37f2f866864cba406ba9805b27b9c03c4a66ed7faab3e67282fefcd9"
+
+[["0.4.0 roblox".docs.items]]
+label = "Tabs"
+name = "components/tabs"
+hash = "baed0760951395a2528dc03fc61828488ac70ca4f8174a91e98f845dc359471e"
+
+[["0.4.0 roblox".docs.items]]
+label = "Text"
+name = "components/text"
+hash = "720d48c0a3ea6a822f3c9f2e66bc8ad6c59be7590c0f0acd2bb76846a900c58e"
+
+[["0.4.0 roblox".docs.items]]
+label = "Toaster"
+name = "components/toaster"
+hash = "a5aa1eb12b0ee26938955cc126275af45ff29d6baa2dcbc514178982a40f18fe"
+
+[["0.4.0 roblox".docs.items]]
+label = "Toggle"
+name = "components/toggle"
+hash = "a385ed2622c4a2991d5db1d87dbca1904b88bca84605fe740f45dd66d3fbb19c"
+
+[["0.4.0 roblox".docs.items]]
+label = "Toggle Group"
+name = "components/toggle-group"
+hash = "4a32ec9a7cb52b81f24c81a8851df126fb59a1b50904a05d1e5b64d68a86b742"
+
+[["0.4.0 roblox".docs.items]]
+label = "Tooltip"
+name = "components/tooltip"
+hash = "265bbc1982f6d0a863163624411d3b5df746159fb41d3c6313d1569be79112ac"
+
+[["0.4.0 roblox".docs.items]]
+label = "Tour"
+name = "components/tour"
+hash = "9ae56b6df23c72ccbbc734b37b114c66b2eb0f8757225c4cf4f63cb440eaa5fb"
+
+[["0.4.0 roblox".docs.items]]
+label = "Waveform"
+name = "components/waveform"
+hash = "a734cd1280c6284038ff9a05172d1659247f94227ac2d29d89c294dffc596643"
+
+[["0.4.0 roblox".docs]]
+label = "Developing Lucy"
+name = "development"
+hash = "fcad147f48d1721a9a080af8ac464e5a8957d4a769be3f14da634e0cc2864de6"
+
+[["0.4.0 roblox".docs]]
+label = "Getting started"
+name = "index"
+hash = "31035837d2462367ab01d45df6ca3fa72315fc7a5f2903b0c9b95db69c77f2d7"
+
+[["0.4.0 roblox".docs]]
+label = "Guide"
+
+[["0.4.0 roblox".docs.items]]
+label = "Add a theme"
+name = "guide/themes"
+hash = "ea0eb57424a9febc9d932b1e2e4790bf3e1c33d52aad1b8bc3df56f7d27e320f"
+
+[["0.4.0 roblox".docs.items]]
+label = "Add icons"
+name = "guide/icons"
+hash = "b9b847cf2a1694330d657026ce55272b0f7576e0a4001699a30dd0dbcf9b9a1e"
+
+[["0.4.0 roblox".docs.items]]
+label = "Auras"
+name = "guide/auras"
+hash = "8c4d25f2da4578d2c311174bbd9f43692bf42399f207b433b11824afcb1a60a9"
+
+[["0.4.0 roblox".docs.items]]
+label = "Build a component"
+name = "guide/components"
+hash = "0be400785b0b77b67650c768ff7f1554e83087a7e4f8868983a3379c529db465"
+
+[["0.4.0 roblox".docs.items]]
+label = "Build screens with scenes"
+name = "guide/scenes"
+hash = "49b6ae1749f1e00f02c3d04ead2836a2ab5b6e253eddf3252edd242a61a8f2af"
+
+[["0.4.0 roblox".docs.items]]
+label = "Hotkeys and modal input"
+name = "guide/actions"
+hash = "68a3cdf8fcf996495ed516a95f1c12831fab4ca5211277f8812ae68c4cba6056"
+
+[["0.4.0 roblox".docs.items]]
+label = "Make your UI accessible"
+name = "guide/accessibility"
+hash = "10959e7c03c5185cc1389a1709139eb174d5284e56efacea78edb1f60a2cf508"
+
+[["0.4.0 roblox".docs.items]]
+label = "Share logic with composables"
+name = "guide/composables"
+hash = "7612d70c519b32d43fc0ecab2851fba45bbfd8c209fcb611a1c75d6f2decc5fc"
+
+[["0.4.0 roblox".docs.items]]
+label = "Share state with the server"
+name = "guide/server"
+hash = "2e963f37db594e42340c17271eefcc420590e159115483ceeacebd04f40b1b5a"
+
+[["0.4.0 roblox".docs.items]]
+label = "UI in the world"
+name = "guide/world-ui"
+hash = "c68160093959ed2e0482caefbd4f23bca00b13fb7b1ca7a764587faeedd34aa4"
+
+[["0.4.0 roblox".docs.items]]
+label = "Use Lucy with agents"
+name = "guide/agents"
+hash = "18c6f9758cabf8b1e21c57566b1df272229dc09c6d58d8c0d4ebdfbef72636b6"
+
+[["0.4.0 roblox".docs.items]]
+label = "Work with app state"
+name = "guide/app-state"
+hash = "750f9e031cda11472da5e9bad3e2fbf57f50d9d1b475d166aaa01622d6583436"
+
+[["0.4.0 roblox".docs.items]]
+label = "Write a tutorial"
+name = "guide/tutorials"
+hash = "597f24e18eb2d47eb4db7a67657df67e6d02982603517a62bd22658d3dd58044"
+
+[["0.4.0 roblox".docs]]
+label = "Known issues"
+name = "known-issues"
+hash = "c36cb0877ac54b7fd49829f0a841505d74ca81732d1937f43a3e89798566fc4c"
+
+[["0.4.0 roblox".docs]]
+label = "Lucy architecture"
+name = "architecture"
+hash = "5ec5b0d98e2b49eabe21a566ab217619cbbd4b211f0f80bc8d3a9f112b81025a"
+
+[["0.4.0 roblox".docs]]
+label = "Reactivity"
+name = "reactivity"
+hash = "d414d5dee7bf401f773a8c5dbbfaa1cf35650f38af947fb65d4e0ead039db897"
+
+[["0.4.0 roblox".docs]]
+label = "Recipes"
+
+[["0.4.0 roblox".docs.items]]
+label = "Game folder structure"
+name = "recipes/folder-structure"
+hash = "b4e59641db8179fd1ef64a9f44e3c55f343c747f04ca2bef0d4ac01c73e592a0"
+
+[["0.4.0 roblox".docs.items]]
+label = "HUD"
+name = "recipes/hud"
+hash = "0d427cb8037935d6362e74bb383d8f789bf6175599eca133b0f3bb136d85c93f"
+
+[["0.4.0 roblox".docs.items]]
+label = "Leaderboards"
+name = "recipes/leaderboards"
+hash = "2cd9391dfc621c611c14ac37cdc82d51ef0e036ea29e640443afd6a2e53c1c60"
+
+[["0.4.0 roblox".docs.items]]
+label = "Pause menu"
+name = "recipes/pause-menu"
+hash = "5e4a7d889bdc90f7c07656e8f922f5175d0a6de6c8b8a388ef3b262ee47e9acb"
+
+[["0.4.0 roblox".docs.items]]
+label = "Prompts and proximity"
+name = "recipes/proximity-interactions"
+hash = "3a106f3bcb35e3d69cd71592f797738b7504b87a7a8629033409b53f40b15a04"
+
+[["0.4.0 roblox".docs.items]]
+label = "Recipes"
+name = "recipes/index"
+hash = "409160ecc54f179bb4032d5b283af69675b2309bc19ac8915fe0fae63907953d"
+
+[["0.4.0 roblox".docs.items]]
+label = "Save player data"
+name = "recipes/save-data"
+hash = "09a87d788df5f98968409906296d9b97159aa0d28bebb2c0bdbc20f8449a1c5a"
+
+[["0.4.0 roblox".docs.items]]
+label = "Settings menu that saves"
+name = "recipes/settings"
+hash = "5d87aef67fb67edbdaea108a2e2b9ab6227b410ca7db5f3ac7d581f64aead34f"
+
+[["0.4.0 roblox".docs.items]]
+label = "Shop"
+name = "recipes/shop"
+hash = "4d89607724918212a7333ac3717ebac7fcff54eff3c8c2d911e883c91057fd1e"
+
+[["0.4.0 roblox".docs]]
+label = "Reference"
+
+[["0.4.0 roblox".docs.items]]
+label = "Accessibility"
+name = "reference/accessibility"
+hash = "c44b00cb690ea9bfecd55f829cd28c11be6d6b820d070c2f1254ea017aa067e4"
+
+[["0.4.0 roblox".docs.items]]
+label = "Boards"
+name = "reference/boards"
+hash = "57b9a5f03285568ed80e637047aca8ca2454b8bafab7bf5eb3a4ae55446cb485"
+
+[["0.4.0 roblox".docs.items]]
+label = "Colours"
+name = "reference/colors"
+hash = "7413c8320adf1ef09c5bfdd80ab3e9a2ad0bbd5c3f30181a91ec9c956eb331f3"
+
+[["0.4.0 roblox".docs.items]]
+label = "Composables"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "Composables"
+name = "reference/composables/index"
+hash = "666666386895fdbd10eacde4e2a545b78dcfabaa77dc4429609ef2feef1d4657"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useBackHandler"
+name = "reference/composables/use-back-handler"
+hash = "03186aed929f5f37d290c9a342e3cde30c818ce2d52227b35d565e0fa571681b"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useCount"
+name = "reference/composables/use-count"
+hash = "033815028f8691b04f5fdc14e06fd1fa8cde43775ca2e168b868d4c79d11c6af"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useCountdown"
+name = "reference/composables/use-countdown"
+hash = "dc5b0613209cf427da3e272b11f6a66018db8dd6479224287129454c3b90fa8d"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useDelayGroup"
+name = "reference/composables/use-delay-group"
+hash = "a3307fe3be551ca3bf9dce46ec4387492176271aba97e5462d658eda858bddb0"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useDensity"
+name = "reference/composables/use-density"
+hash = "c8d5d916993a94cde7508a949d06f026fa97e21e28cf1044c3715125d3e944ab"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useDismiss"
+name = "reference/composables/use-dismiss"
+hash = "7b0736af6772f9603f265eaab876124dff7bb3716a89590d22a8ca217e2f1831"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useDrag"
+name = "reference/composables/use-drag"
+hash = "0b2e03c2fa2d2bc23123bd875b5be737adebc2141eb145dcdb000290b7c3f5b7"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useFit"
+name = "reference/composables/use-fit"
+hash = "57544896e7ab06ef678aeb57eb69c47013a0bd11182af4e93247e907d4546d52"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useFocus"
+name = "reference/composables/use-focus"
+hash = "96e5a9dce7a21854e82b005d7eb912d6aa313b4185757547f38557998ed877c2"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useFocusScope"
+name = "reference/composables/use-focus-scope"
+hash = "839d8396c3cfc67621631f243264550d044aec40488b94c3cafee66f95f6f38b"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useFocusZone"
+name = "reference/composables/use-focus-zone"
+hash = "e6284088b10c6bf6e425f2736e1687fef6e8bcce1d447e6fbdf972f9bea6f290"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useHasVisibleChild"
+name = "reference/composables/use-has-visible-child"
+hash = "9cd1f4da7fea49d8c06632a781813c9f488f0f0558514cd070b3b78d8ba3982f"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useHoldArrows"
+name = "reference/composables/use-hold-arrows"
+hash = "388033deccda16037339fe3ffbd44fb882327167d10627069807572c7477f03c"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useHover"
+name = "reference/composables/use-hover"
+hash = "1b1bf21f582983c406343016ae3212e800a96e6b05085f334563aeb612d2375d"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useIntersect"
+name = "reference/composables/use-intersect"
+hash = "d11c0209459707d70baeccd0b2401c16edd17be7c2144e085be8483f3e092d5c"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useMetric"
+name = "reference/composables/use-metric"
+hash = "ad2e69dfdcc0701e0afe5b303b149be435b4eabfba0d315ff5b3ed089f089393"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "usePress"
+name = "reference/composables/use-press"
+hash = "ae502ae8151e225cb1088428d8c767672cad2cef7ce3df3bd8f252a528db0354"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useProximity"
+name = "reference/composables/use-proximity"
+hash = "5e283160cf140e5432486d9c8f5a272d5f571a62349bfa8fce126f96f4930737"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useRequest"
+name = "reference/composables/use-request"
+hash = "4f7f049bfeb232499f233242f9a0eb403dd249501d942a3e13720c6b5e3fadf8"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useResponsive"
+name = "reference/composables/use-responsive"
+hash = "3eb6e561c77ec4aac63fbc27a487e3964e378c89ca357277edf3f761c0ef517a"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useReveal"
+name = "reference/composables/use-reveal"
+hash = "df143c0d9541ce1f4e1fab08a4cc20665afef2da5e1b503526ed77c0cb62c59d"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useSize"
+name = "reference/composables/use-size"
+hash = "9ad35c01c8fcc70799628346127d3dff7398664b3742299c4fb842c0516afc33"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useSort"
+name = "reference/composables/use-sort"
+hash = "205a81a3d600613b7c91651170aa1767033c2e98d24aa0f968399c382b140b38"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useTable"
+name = "reference/composables/use-table"
+hash = "ea54b26090f78fc2a0fed38c598c60f844d62f512fcf52cccd90af8d6acbc6ab"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useUiSound"
+name = "reference/composables/use-ui-sound"
+hash = "d5fbe2853da84d29ad99b668c2d7ad27b24ecfc6b4ec86d5eb7d6b5bc59a65fb"
+
+[["0.4.0 roblox".docs.items.items]]
+label = "useWhile"
+name = "reference/composables/use-while"
+hash = "afddc9a103f2e1145aa87e28faa5aeaa5a618dbd54fd6d78bfdddcc08fb94c22"
+
+[["0.4.0 roblox".docs.items]]
+label = "Devtools"
+name = "reference/devtools"
+hash = "3a630b9d456dd82db23e631b2fa4f56e8e366a3cc762665469da5ff8a5b5f52a"
+
+[["0.4.0 roblox".docs.items]]
+label = "Dialogue trees"
+name = "reference/dialogue-tree"
+hash = "022439d7e3f2592133e6866afb24f876ccca7c61d1a3378513c317adaa3611b1"
+
+[["0.4.0 roblox".docs.items]]
+label = "Everything on Lucy"
+name = "reference/api"
+hash = "c6aff1ab1f1232ba638e15874b9426d5ea793a2ed677796932b3e777b76a0153"
+
+[["0.4.0 roblox".docs.items]]
+label = "Tag binder"
+name = "reference/binder"
+hash = "c18235295da455300a191c99fb60b2fbf56f55e0f0322d478328474a03928e67"
+
+[["0.4.0 roblox".docs.items]]
+label = "The app"
+name = "reference/app"
+hash = "5b9111c64ab88813b6f5079e4f1d291277e792e21d34ae907fde465991a4fb20"
+
+[["0.4.0 roblox".docs.items]]
+label = "The data queue"
+name = "reference/data-queue"
+hash = "4e874d27a12c951838ea1a7153df700a9ad09d2cc3408d427d37a8ec56c30e64"
+
+[["0.4.0 roblox".docs.items]]
+label = "The server"
+name = "reference/server"
+hash = "edf1ac9212dae68cba73141eb9e95b200cb2a867ca8e717093b7933dce246640"
+
+[["0.4.0 roblox".docs.items]]
+label = "The store"
+name = "reference/store"
+hash = "bd066df2ffcda80047b0ce09283c8a427b8a865bf3204dee9106e393efcda96c"
+
+[["0.4.0 roblox".docs.items]]
+label = "Theming"
+name = "reference/theming"
+hash = "1738978a678df61d48ef52e9faad6219177743981f6932a4db3bacf35b3aa291"
+
+[["0.4.0 roblox".docs.items]]
+label = "Utils"
+name = "reference/utils"
+hash = "070b62739e03d1c2db34ffef024bad085330b71fd960a1ad8ae03c2d35cdb317"
+
+[["0.4.0 roblox".docs]]
+label = "Stories and preview"
+name = "stories"
+hash = "7ff4a3373cc18744ca0a91d12fadb8fcb82e889a504e99fb55a768039eba0074"
