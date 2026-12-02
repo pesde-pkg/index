@@ -1276,3 +1276,20 @@ hash = "070b62739e03d1c2db34ffef024bad085330b71fd960a1ad8ae03c2d35cdb317"
 label = "Stories and preview"
 name = "stories"
 hash = "7ff4a3373cc18744ca0a91d12fadb8fcb82e889a504e99fb55a768039eba0074"
+
+["0.4.2 roblox"]
+published_at = "2026-12-02T06:04:08.614250018Z"
+description = "Lucy: a UI and app framework for Roblox, built on Universal Styling"
+license = "MIT"
+authors = ["GOATsoft <hello@goatsoft.io>"]
+repository = "https://github.com/goatsoft/lucy"
+
+["0.4.2 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+[["0.4.2 roblox".docs]]
+label = "Lucy"
+name = "intro"
+hash = "4b7656e7bcfaf13a5074241275d4d82086c65e0c294f8e5fbc6b57ddb48f712c"
