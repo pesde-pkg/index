@@ -459,3 +459,14 @@ repository = "https://github.com/XopoIII/BlinkBlox"
 ["1.6.2 lune".target]
 environment = "lune"
 bin = "release/blinkblox_pesde.luau"
+
+["1.6.3 lune"]
+published_at = "2026-12-02T13:37:02.864873933Z"
+description = "An IDL compiler written in Luau for ROBLOX buffer networking, with hardened inbound handling"
+license = "MIT"
+authors = ["XopoIII", "1axen"]
+repository = "https://github.com/XopoIII/BlinkBlox"
+
+["1.6.3 lune".target]
+environment = "lune"
+bin = "release/blinkblox_pesde.luau"
