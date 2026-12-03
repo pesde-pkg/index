@@ -253,3 +253,19 @@ lune = "^0.11.0"
 
 ["0.1.0-alpha.13-dev.3 lune".dependencies]
 ro_cloud = [{ name = "ernisto/ro_cloud", version = "=0.1.0-beta.4", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
+
+["0.1.0-alpha.13-dev.4 lune"]
+published_at = "2026-12-03T20:23:02.769802224Z"
+license = "MIT"
+
+["0.1.0-alpha.13-dev.4 lune".target]
+environment = "lune"
+lib = "lib/init.luau"
+bin = "cli/init.luau"
+
+["0.1.0-alpha.13-dev.4 lune".engines]
+pesde = "^0.7.6"
+lune = "^0.11.0"
+
+["0.1.0-alpha.13-dev.4 lune".dependencies]
+ro_cloud = [{ name = "ernisto/ro_cloud", version = "=0.1.0-beta.4", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
