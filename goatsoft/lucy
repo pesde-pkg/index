@@ -1293,3 +1293,20 @@ build_files = ["src"]
 label = "Lucy"
 name = "intro"
 hash = "4b7656e7bcfaf13a5074241275d4d82086c65e0c294f8e5fbc6b57ddb48f712c"
+
+["0.4.3 roblox"]
+published_at = "2026-12-03T19:14:24.879383534Z"
+description = "Lucy: a UI and app framework for Roblox, built on Universal Styling"
+license = "MIT"
+authors = ["GOATsoft <hello@goatsoft.io>"]
+repository = "https://github.com/goatsoft/lucy"
+
+["0.4.3 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+[["0.4.3 roblox".docs]]
+label = "Lucy"
+name = "intro"
+hash = "4b7656e7bcfaf13a5074241275d4d82086c65e0c294f8e5fbc6b57ddb48f712c"
