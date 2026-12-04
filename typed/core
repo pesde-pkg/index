@@ -1,3 +1,18 @@
+["0.10.0 roblox"]
+published_at = "2026-12-04T23:41:44.542102881Z"
+description = "luau runtime type validation library"
+license = "MIT"
+authors = ["metamethods"]
+repository = "https://github.com/metamethods/typed"
+
+["0.10.0 roblox".target]
+environment = "roblox"
+lib = "lib/init.luau"
+build_files = ["lib"]
+
+["0.10.0 roblox".dependencies]
+engine = [{ name = "typed/engine", version = "^0.1.0", index = "https://github.com/pesde-pkg/index" }, "peer"]
+
 ["0.10.0 luau"]
 published_at = "2026-12-04T23:41:42.03329553Z"
 description = "luau runtime type validation library"
