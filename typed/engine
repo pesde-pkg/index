@@ -1,0 +1,10 @@
+["0.1.0 luau"]
+published_at = "2026-12-04T23:36:23.859314552Z"
+description = "underlying engine of typed"
+license = "MIT"
+authors = ["metamethods"]
+repository = "https://github.com/metamethods/typed"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "lib/init.luau"
