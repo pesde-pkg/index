@@ -1,0 +1,13 @@
+["0.10.0 luau"]
+published_at = "2026-12-04T23:41:42.03329553Z"
+description = "luau runtime type validation library"
+license = "MIT"
+authors = ["metamethods"]
+repository = "https://github.com/metamethods/typed"
+
+["0.10.0 luau".target]
+environment = "luau"
+lib = "lib/init.luau"
+
+["0.10.0 luau".dependencies]
+engine = [{ name = "typed/engine", version = "^0.1.0", index = "https://github.com/pesde-pkg/index" }, "peer"]
