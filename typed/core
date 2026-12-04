@@ -29,6 +29,21 @@ lib = "lib/init.luau"
 ["0.10.0 luau".dependencies]
 engine = [{ name = "typed/engine", version = "^0.1.0", index = "https://github.com/pesde-pkg/index" }, "peer"]
 
+["0.10.1 roblox"]
+published_at = "2026-12-04T23:55:54.514076942Z"
+description = "luau runtime type validation library"
+license = "MIT"
+authors = ["metamethods"]
+repository = "https://github.com/metamethods/typed"
+
+["0.10.1 roblox".target]
+environment = "roblox"
+lib = "lib/init.luau"
+build_files = ["lib"]
+
+["0.10.1 roblox".dependencies]
+engine = [{ name = "typed/engine", version = "^0.1.0", index = "https://github.com/pesde-pkg/index" }, "peer"]
+
 ["0.10.1 luau"]
 published_at = "2026-12-04T23:55:51.907617469Z"
 description = "luau runtime type validation library"
