@@ -1,3 +1,6 @@
+[meta]
+deprecated = "Package has been moved to typed/core"
+
 ["0.1.0 roblox"]
 published_at = "2026-07-11T09:41:31.176390682Z"
 description = "runtime type validation library for luau with full typechecking"
