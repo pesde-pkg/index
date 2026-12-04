@@ -1,3 +1,6 @@
+[meta]
+deprecated = "Package has been moved to typed/engine"
+
 ["0.1.0 lune"]
 published_at = "2026-10-02T19:24:47.450273414Z"
 description = "core library for all typed packages"
