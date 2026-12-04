@@ -1,0 +1,14 @@
+["0.9.1 roblox"]
+published_at = "2026-12-04T22:23:21.725518972Z"
+description = "A state handler for Vide that lets you build UI components with states, and change their properties as the state changes."
+license = "MIT"
+authors = ["iDemandSky"]
+repository = "https://github.com/iDemandSky/VideState"
+
+["0.9.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["0.9.1 roblox".dependencies]
+Vide = [{ wally = "wally#centau/vide", version = "^0.4.1", index = "https://github.com/UpliftGames/wally-index" }, "standard"]
