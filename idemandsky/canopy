@@ -21,3 +21,15 @@ repository = "https://github.com/iDemandSky/Canopy"
 environment = "roblox"
 lib = "dist/init.luau"
 build_files = ["dist"]
+
+["0.2.1 roblox"]
+published_at = "2026-12-06T11:49:28.943015239Z"
+description = "A hierarchical state machine for Roblox (luau): nested states, timed states, and events that pass outwards from the innermost state."
+license = "MIT"
+authors = ["iDemandSky"]
+repository = "https://github.com/iDemandSky/Canopy"
+
+["0.2.1 roblox".target]
+environment = "roblox"
+lib = "dist/init.luau"
+build_files = ["dist"]
