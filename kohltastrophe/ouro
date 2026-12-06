@@ -1,3 +1,6 @@
+[meta]
+deprecated = "Published on Wally only; install via: pesde add wally#kohltastrophe/ouro"
+
 ["0.1.0 roblox"]
 published_at = "2026-11-30T17:23:19.03116198Z"
 description = "Self-hosted Luau 0.748 lexer, parser, bytecode compiler, and sandboxed register VM in pure Luau."
