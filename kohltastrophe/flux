@@ -1,3 +1,6 @@
+[meta]
+deprecated = "Published on Wally only; install via: pesde add wally#kohltastrophe/flux"
+
 ["0.5.2 roblox"]
 published_at = "2026-11-21T02:24:45.612093552Z"
 description = "Reactive UI library for Luau."
