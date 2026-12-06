@@ -1,0 +1,11 @@
+["0.1.0 roblox"]
+published_at = "2026-12-06T00:50:46.310819146Z"
+description = "A hierarchical state machine for Roblox (luau): nested states, timed states, and events that pass outwards from the innermost state."
+license = "MIT"
+authors = ["iDemandSky"]
+repository = "https://github.com/iDemandSky/Canopy"
+
+["0.1.0 roblox".target]
+environment = "roblox"
+lib = "dist/init.luau"
+build_files = ["dist"]
