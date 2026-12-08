@@ -7,3 +7,13 @@ authors = ["acecateer"]
 ["0.1.0 lune".target]
 environment = "lune"
 lib = "src/main.luau"
+
+["0.1.1 lune"]
+published_at = "2026-12-08T16:10:20.872188892Z"
+description = "Lune interface for Redis"
+license = "MIT"
+authors = ["acecateer"]
+
+["0.1.1 lune".target]
+environment = "lune"
+lib = "src/main.luau"
