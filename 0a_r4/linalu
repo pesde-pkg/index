@@ -1,0 +1,9 @@
+["0.1.0 luau"]
+published_at = "2026-12-10T16:07:52.637681437Z"
+description = "A performance-oriented linear algebra library for Luau."
+license = "MIT"
+repository = "https://github.com/0a-r4/linalu"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
