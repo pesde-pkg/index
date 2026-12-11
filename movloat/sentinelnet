@@ -1,0 +1,14 @@
+["3.0.0 roblox"]
+published_at = "2026-12-11T16:11:31.111506628Z"
+description = "Network WAF and gateway for Roblox: 1-byte port routing, per-port rate limits, type and size checks, optional binary serialization."
+license = "MIT"
+authors = ["movloat"]
+repository = "https://github.com/movloat/SentinelNet"
+
+["3.0.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["3.0.0 roblox".engines]
+pesde = "^0.7.0"
