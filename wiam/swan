@@ -329,3 +329,26 @@ label = "Concepts"
 position = 2
 name = "concepts"
 hash = "911efab299e659ecc2dceb7bf99cfd61a807dd98bc14745bd6dc57bdddf12f77"
+
+["2.0.0 lune"]
+published_at = "2026-12-11T23:09:00.514745963Z"
+description = "A convenient state management/UI library"
+license = "MPL-2.0"
+authors = ["wiam"]
+repository = "https://codeberg.org/wiam/swan"
+
+["2.0.0 lune".target]
+environment = "lune"
+lib = "src/init.luau"
+
+[["2.0.0 lune".docs]]
+label = "Installation"
+position = 1
+name = "intro"
+hash = "d8dc16cc80ab3b6c1f2a45c9dd7a0ee757854a814b931cf449de3fa2a850e18e"
+
+[["2.0.0 lune".docs]]
+label = "Overview"
+position = 2
+name = "overview"
+hash = "88a5a822cccb7948edaed014d324e27193e4363ebf1174bc0992b44479702aad"
