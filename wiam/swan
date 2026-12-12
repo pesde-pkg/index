@@ -399,3 +399,26 @@ label = "Overview"
 position = 2
 name = "overview"
 hash = "88a5a822cccb7948edaed014d324e27193e4363ebf1174bc0992b44479702aad"
+
+["2.0.1 luau"]
+published_at = "2026-12-12T13:58:20.488407398Z"
+description = "A convenient state management/UI library"
+license = "MPL-2.0"
+authors = ["wiam"]
+repository = "https://codeberg.org/wiam/swan"
+
+["2.0.1 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+[["2.0.1 luau".docs]]
+label = "Installation"
+position = 1
+name = "intro"
+hash = "d8dc16cc80ab3b6c1f2a45c9dd7a0ee757854a814b931cf449de3fa2a850e18e"
+
+[["2.0.1 luau".docs]]
+label = "Overview"
+position = 2
+name = "overview"
+hash = "d4831ccd05be9655698c779bf699aabacbc34b93be880be2828faf075f9018fb"
