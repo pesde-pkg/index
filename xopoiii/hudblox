@@ -585,3 +585,15 @@ repository = "https://github.com/XopoIII/HudBlox"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.24.1 roblox"]
+published_at = "2026-12-14T01:36:30.252297477Z"
+description = "HUD capsules and round buttons that look like Roblox's own top bar, placed by the device's real safe zones"
+license = "MIT"
+authors = ["XopoIII"]
+repository = "https://github.com/XopoIII/HudBlox"
+
+["0.24.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
