@@ -130,3 +130,15 @@ yanked = true
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.4.7 roblox"]
+published_at = "2026-12-14T01:53:57.870024215Z"
+description = "A Roblox game's words in twenty-five languages: Luau tables looked up by key, plural forms, and the lint that keeps the tables whole"
+license = "MIT"
+authors = ["XopoIII"]
+repository = "https://github.com/XopoIII/LocaleBlox"
+
+["0.4.7 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
