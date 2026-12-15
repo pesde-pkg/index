@@ -57,3 +57,18 @@ build_files = ["src"]
 
 ["1.1.0 roblox".engines]
 pesde = "^0.7.0"
+
+["2.0.0 roblox"]
+published_at = "2026-12-15T21:10:30.063967783Z"
+description = "A reactive state and animation library for Roblox"
+license = "MIT"
+authors = ["Mia Gobble"]
+repository = "https://github.com/MiaGobble/Seam"
+
+["2.0.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["2.0.0 roblox".engines]
+pesde = "^0.7.0"
