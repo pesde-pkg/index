@@ -1,3 +1,15 @@
+["0.1.0 roblox"]
+published_at = "2026-12-17T03:51:17.355765249Z"
+description = "A community-made port of ink, inkle's narrative scripting language"
+license = "MIT"
+authors = ["yuna0x0 <yuna@yuna0x0.com>"]
+repository = "https://github.com/yuna0x0/ink-luau"
+
+["0.1.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
 ["0.1.0 luau"]
 published_at = "2026-12-17T03:50:56.954818135Z"
 description = "A community-made port of ink, inkle's narrative scripting language"
