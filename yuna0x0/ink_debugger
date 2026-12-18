@@ -1,0 +1,11 @@
+["0.2.0 roblox_server"]
+published_at = "2026-12-18T03:34:28.8923745Z"
+description = "Inspect ink story variables on the server during Roblox Studio playtests"
+license = "MIT"
+authors = ["yuna0x0 <yuna@yuna0x0.com>"]
+repository = "https://github.com/yuna0x0/ink-luau"
+
+["0.2.0 roblox_server".target]
+environment = "roblox_server"
+lib = "src/init.luau"
+build_files = ["src"]
