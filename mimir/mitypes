@@ -1,0 +1,11 @@
+["0.1.0-alpha.1 roblox"]
+published_at = "2026-12-19T20:37:20.750073939Z"
+description = "Type-level utilities for Luau: Partial, Required, ReadOnly, FlattenTable, Clean and more"
+license = "MIT"
+authors = ["Mimir"]
+repository = "https://github.com/mounirMimir/MiTypes"
+
+["0.1.0-alpha.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
