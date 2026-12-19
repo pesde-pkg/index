@@ -1,0 +1,10 @@
+["0.1.0 luau"]
+published_at = "2026-12-19T17:54:42.335723426Z"
+description = "CLI framework for Luau"
+license = "MIT"
+authors = ["0a-r4"]
+repository = "https://github.com/0a-r4/kona-cli"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
