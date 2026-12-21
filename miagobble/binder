@@ -48,3 +48,20 @@ build_files = ["init.luau"]
 Bucket = [{ name = "miagobble/bucket", version = "^1.0.7", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
 Signal = [{ name = "miagobble/signal", version = "^1.0.3", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
 TagUtils = [{ name = "miagobble/tag_utils", version = "^1.0.3", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
+
+["1.1.0 roblox"]
+published_at = "2026-12-21T00:22:03.213824287Z"
+description = "Binds OOP classes to Roblox instances through CollectionService tags."
+license = "MIT"
+authors = ["Mia Gobble (https://praxis.igottic.com/)"]
+repository = "https://github.com/MiaGobble/Praxis"
+
+["1.1.0 roblox".target]
+environment = "roblox"
+lib = "init.luau"
+build_files = ["init.luau"]
+
+["1.1.0 roblox".dependencies]
+Bucket = [{ name = "miagobble/bucket", version = "^1.1.0", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
+Signal = [{ name = "miagobble/signal", version = "^1.1.0", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
+TagUtils = [{ name = "miagobble/tag_utils", version = "^1.1.0", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
