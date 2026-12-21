@@ -230,3 +230,19 @@ lib = "src/init.luau"
 quad_error = [{ name = "qwreey/quad_error", version = "^4.0.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
 quad_types = [{ name = "qwreey/quad_types", version = "^4.0.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
 type_version_check = [{ name = "qwreey/type_version_check", version = "^4.0.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
+
+["4.1.0 luau"]
+published_at = "2026-12-21T02:16:24.935829641Z"
+description = "quad — engine-agnostic core of the DOMless UI renderer: Store/State/Source reactivity and a pluggable dispatch engine"
+license = "MIT"
+authors = ["qwreey <me@qwreey.moe>"]
+repository = "https://github.com/qwreey/quad"
+
+["4.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+["4.1.0 luau".dependencies]
+quad_error = [{ name = "qwreey/quad_error", version = "^4.0.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
+quad_types = [{ name = "qwreey/quad_types", version = "^4.1.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
+type_version_check = [{ name = "qwreey/type_version_check", version = "^4.1.0", index = "https://github.com/pesde-pkg/index", target = "luau" }, "standard"]
