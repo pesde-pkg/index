@@ -9,3 +9,15 @@ repository = "https://github.com/Layfate/Strata"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.2.0 roblox"]
+published_at = "2026-12-22T04:36:05.68263293Z"
+description = "Typed, versioned schemas for Roblox player data: one declaration gives you the Luau type, defaults, DataStore-safe validation and migrations."
+license = "MIT"
+authors = ["Zense"]
+repository = "https://github.com/Layfate/Strata"
+
+["0.2.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
