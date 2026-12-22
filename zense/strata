@@ -21,3 +21,67 @@ repository = "https://github.com/Layfate/Strata"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.2.1 roblox"]
+published_at = "2026-12-22T04:49:41.014044138Z"
+description = "Typed, versioned schemas for Roblox player data: one declaration gives you the Luau type, defaults, DataStore-safe validation and migrations."
+license = "MIT"
+authors = ["Zense"]
+repository = "https://github.com/Layfate/Strata"
+
+["0.2.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+[["0.2.1 roblox".docs]]
+label = "Getting started"
+position = 1
+name = "getting-started"
+hash = "c81bb139c9c8919da4f01cb4619159eb6e7bf4e5d108a0778e1eda85508a8d56"
+
+[["0.2.1 roblox".docs]]
+label = "Guides"
+position = 2
+
+[["0.2.1 roblox".docs.items]]
+label = "Modeling data"
+position = 1
+name = "guides/modeling"
+hash = "887f4eb9173321b0e91904303fc8070cea8ad7e3fec9fa3336dbe95d47a4eb9f"
+
+[["0.2.1 roblox".docs.items]]
+label = "Versioning and migrations"
+position = 2
+name = "guides/migrations"
+hash = "cef893e49a52ba84e198d9a17331e97719d70e856d8c0ba5fe56d7554f2ed78b"
+
+[["0.2.1 roblox".docs.items]]
+label = "Roblox types and codecs"
+position = 3
+name = "guides/roblox-types"
+hash = "ca60740d0f6dd81d2e67104a5e4736e511f1e7ea437353397a841506b5b3a0b8"
+
+[["0.2.1 roblox".docs.items]]
+label = "ProfileStore"
+position = 4
+name = "guides/profilestore"
+hash = "63704ef5ba4d88f45950be4ac7e75469a2dbbe22dfeb98739ce8ff8f53880f00"
+
+[["0.2.1 roblox".docs]]
+label = "API reference"
+position = 3
+name = "api"
+hash = "b486c23581c6e8f76f2eda346e61654b3d21af86781e531f3a6c3b8baea29921"
+
+[["0.2.1 roblox".docs]]
+label = "FAQ and troubleshooting"
+position = 4
+name = "faq"
+hash = "a8ebb224bbad3fef280c2a4122681ceecff6a7c7281bc3d6df4d71c8d2e47583"
+
+[["0.2.1 roblox".docs]]
+label = "Performance"
+position = 5
+name = "performance"
+hash = "20755b9aa19342ada087cddcb727d2eb1792e1679d55738c8b86dda9b23752ba"
