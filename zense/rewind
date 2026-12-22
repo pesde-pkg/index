@@ -9,3 +9,15 @@ repository = "https://github.com/Layfate/Rewind"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.1.2 roblox"]
+published_at = "2026-12-22T04:43:10.750978585Z"
+description = "Client prediction, server reconciliation, interpolation and lag compensation for Roblox, with safe buffer codecs for UnreliableRemoteEvent."
+license = "MIT"
+authors = ["Zense"]
+repository = "https://github.com/Layfate/Rewind"
+
+["0.1.2 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
