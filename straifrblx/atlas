@@ -1,0 +1,10 @@
+["0.1.0 roblox"]
+published_at = "2026-12-24T22:38:23.266360586Z"
+description = "Typed icon sets and sprite sheets for Roblox UI."
+license = "MIT"
+repository = "https://github.com/StraiFRBLX/atlas"
+
+["0.1.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
