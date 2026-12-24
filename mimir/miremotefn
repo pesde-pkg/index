@@ -24,6 +24,7 @@ build_files = ["src"]
 published_at = "2026-07-26T16:37:31.372266555Z"
 license = "MIT"
 authors = ["mimir"]
+yanked = true
 
 ["0.1.2-rc.1 roblox".target]
 environment = "roblox"
