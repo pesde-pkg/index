@@ -29,3 +29,13 @@ authors = ["mimir"]
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.1.2-rc.2 roblox"]
+published_at = "2026-12-24T15:35:07.254428753Z"
+license = "MIT"
+authors = ["mimir"]
+
+["0.1.2-rc.2 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
