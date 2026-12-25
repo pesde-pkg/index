@@ -8,3 +8,14 @@ repository = "https://github.com/StraiFRBLX/atlas"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.2.0 roblox"]
+published_at = "2026-12-25T16:40:39.999478347Z"
+description = "Access thousands of free and open-source UI icons in Roblox, right from a single package."
+license = "MIT"
+repository = "https://github.com/StraiFRBLX/atlas"
+
+["0.2.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
