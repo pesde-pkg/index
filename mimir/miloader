@@ -32,3 +32,15 @@ repository = "https://github.com/mounirMimir/MiLoader"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.1.2-rc.2 roblox"]
+published_at = "2026-12-25T18:23:03.00892878Z"
+description = "A lightweight Luau utility for automatically loading ModuleScripts and calling their initialization methods."
+license = "MIT"
+authors = ["mimir"]
+repository = "https://github.com/mounirMimir/MiLoader"
+
+["0.1.2-rc.2 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
