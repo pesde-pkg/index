@@ -88,3 +88,15 @@ authors = ["mimir"]
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["0.2.0-rc.1 roblox"]
+published_at = "2026-12-25T18:11:48.358399641Z"
+description = "A simple, type-safe enum module for Luau"
+license = "MIT"
+authors = ["mimir"]
+repository = "https://github.com/mounirMimir/MiEnum"
+
+["0.2.0-rc.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
