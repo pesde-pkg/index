@@ -1,0 +1,20 @@
+["0.1.0-alpha.1 roblox"]
+published_at = "2026-12-25T15:21:24.551062706Z"
+description = "A strictly typed command console for Roblox with a Vide interface, rewritten from Cmdr."
+license = "MIT"
+authors = ["mimir"]
+repository = "https://github.com/mounirMimir/MiCmdr"
+
+["0.1.0-alpha.1 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
+
+["0.1.0-alpha.1 roblox".dependencies]
+MiCleaner = [{ name = "mimir/micleaner", version = "^0.2.0-alpha.1", index = "https://github.com/pesde-pkg/index" }, "standard"]
+MiEnum = [{ name = "mimir/mienum", version = "^0.1.4-rc.4", index = "https://github.com/pesde-pkg/index" }, "standard"]
+MiRemoteFn = [{ name = "mimir/miremotefn", version = "^0.1.2-rc.3", index = "https://github.com/pesde-pkg/index" }, "standard"]
+rojo = [{ name = "pesde/rojo", version = "^7.5.1", index = "https://github.com/pesde-pkg/index", target = "lune" }, "dev"]
+scripts = [{ name = "pesde/scripts_rojo", version = "^0.2.0", index = "https://github.com/pesde-pkg/index", target = "lune" }, "dev"]
+Signal = [{ name = "molyidev/signal", version = "^1.0.3", index = "https://github.com/pesde-pkg/index" }, "standard"]
+Vide = [{ name = "centau/vide", version = "^0.4.0", index = "https://github.com/pesde-pkg/index" }, "standard"]
