@@ -1,0 +1,15 @@
+["2.0.0-rc.18 roblox"]
+published_at = "2026-12-27T19:30:50.485492466Z"
+description = "Terminal UI for the Centurion command framework"
+license = "MIT"
+authors = ["paradoxuum"]
+repository = "https://github.com/paradoxuum/centurion"
+
+["2.0.0-rc.18 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["centurion.luau", "src", "vide.luau"]
+
+["2.0.0-rc.18 roblox".dependencies]
+centurion = [{ name = "paradoxuum/centurion", version = "^2.0.0-rc.12", index = "https://github.com/pesde-pkg/index", target = "roblox" }, "standard"]
+vide = [{ wally = "wally#centau/vide", version = "^0.4.1", index = "https://github.com/UpliftGames/wally-index" }, "standard"]
