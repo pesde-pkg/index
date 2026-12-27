@@ -1,0 +1,11 @@
+["2.0.0-rc.12 roblox"]
+published_at = "2026-12-27T19:27:03.282758292Z"
+description = "A command framework for Roblox"
+license = "MIT"
+authors = ["paradoxuum"]
+repository = "https://github.com/paradoxuum/centurion"
+
+["2.0.0-rc.12 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
