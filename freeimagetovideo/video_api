@@ -1,0 +1,16 @@
+["0.1.0 luau"]
+published_at = "2026-12-29T16:59:43.700822653Z"
+description = "Free image to video AI with no daily cap: strict Luau client, aspect-ratio & native-audio shot validator for Free Image to Video OpenAPI 3.1 and hosted MCP."
+license = "MIT"
+authors = ["Free Image to Video <support@freeimagetovideo.ai> (https://freeimagetovideo.ai/)"]
+repository = "https://freeimagetovideo.ai/image-to-video-api"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+[["0.1.0 luau".docs]]
+label = "Getting Started"
+position = 1
+name = "getting-started"
+hash = "07cbc951fd02a433566ba6ae3f634ef051d2a15a8291e632c506dabd9766b2d5"
