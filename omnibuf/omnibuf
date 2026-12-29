@@ -19,3 +19,14 @@ repository = "https://github.com/omnibuf/omnibuf-luau"
 ["0.1.1 luau".target]
 environment = "luau"
 lib = "src/init.luau"
+
+["0.1.2 luau"]
+published_at = "2026-12-29T12:54:57.363696581Z"
+description = "Luau implementation of the OmniBuf v1 DRAFT-1 binary wire specification for Roblox, Lune, Love2D, and Defold."
+license = "Apache-2.0"
+authors = ["Kevin McDonald"]
+repository = "https://github.com/omnibuf/omnibuf-luau"
+
+["0.1.2 luau".target]
+environment = "luau"
+lib = "src/init.luau"
