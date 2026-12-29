@@ -1,0 +1,16 @@
+["0.2.0 roblox"]
+published_at = "2026-12-29T02:17:44.518044518Z"
+description = "A UI kit for Roblox Studio plugins, made with Seam"
+authors = ["Mia Gobble"]
+repository = "https://github.com/MiaGobble/Jian"
+
+["0.2.0 roblox".target]
+environment = "roblox"
+lib = "Jian/init.luau"
+build_files = ["Jian"]
+
+["0.2.0 roblox".engines]
+pesde = "^0.7.0"
+
+["0.2.0 roblox".dependencies]
+Seam = [{ name = "miagobble/seam", version = "^2.1.0", index = "https://github.com/pesde-pkg/index" }, "dev"]
