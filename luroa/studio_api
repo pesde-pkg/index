@@ -1,0 +1,15 @@
+["0.1.0 luau"]
+published_at = "2026-12-29T16:04:29.937395957Z"
+description = "Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work."
+license = "MIT"
+authors = ["Luroa Studio <support@luroa.ai> (https://luroa.ai/)"]
+repository = "https://git.kaki87.net/luroa/luroa-studio-luau"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+[["0.1.0 luau".docs]]
+label = "Getting Started"
+name = "getting-started"
+hash = "d0d5ab4197908432eb0dac58d1a2695e53d66ef027522c991b9c90fb822b11ba"
