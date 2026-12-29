@@ -1,0 +1,16 @@
+["0.1.0 luau"]
+published_at = "2026-12-29T16:35:25.065966136Z"
+description = "Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card | Veida AI. Strict-typed Luau client for OpenAPI 3.1 image generation & AI sprite sheet workflows."
+license = "MIT"
+authors = ["Veida AI <support@veida.ai> (https://veida.ai/)"]
+repository = "https://git.kaki87.net/veida_ai/veida-wally-sprite-client"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+[["0.1.0 luau".docs]]
+label = "Getting Started"
+position = 1
+name = "getting-started"
+hash = "5b64a5dbd9de40d2de3b2924e4112d1d220b27565ed55e290ee78a72dd69537c"
