@@ -9,3 +9,15 @@ repository = "https://github.com/paradoxuum/centurion"
 environment = "roblox"
 lib = "src/init.luau"
 build_files = ["src"]
+
+["2.0.0 roblox"]
+published_at = "2027-01-01T15:40:52.308704132Z"
+description = "A command framework for Roblox"
+license = "MIT"
+authors = ["paradoxuum"]
+repository = "https://github.com/paradoxuum/centurion"
+
+["2.0.0 roblox".target]
+environment = "roblox"
+lib = "src/init.luau"
+build_files = ["src"]
