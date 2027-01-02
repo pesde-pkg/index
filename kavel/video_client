@@ -1,0 +1,16 @@
+["0.1.0 luau"]
+published_at = "2027-01-02T04:26:16.415835834Z"
+description = "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card."
+license = "MIT"
+authors = ["Kavel <support@kavel.ai> (https://www.kavel.ai/)"]
+repository = "https://www.kavel.ai/api-reference"
+
+["0.1.0 luau".target]
+environment = "luau"
+lib = "src/init.luau"
+
+[["0.1.0 luau".docs]]
+label = "Getting Started"
+position = 1
+name = "getting-started"
+hash = "4f818f2d8c6075577c05b46901073b03af399df67ad708f70952ad1f476166ea"
